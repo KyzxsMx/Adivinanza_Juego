@@ -29,7 +29,7 @@ if not st.session_state.terminado:
             if intento == st.session_state.numero_secreto:
                 st.session_state.mensaje = f"Felicidades pibe, que lo haz logrado jeje, solo te tomaron {st.session_state.intentos_usados} intento(s)"
                 st.session_state.terminado = True
-            elif st.session_state.intentos_usados == 0:
+            elif st.session_state.intentos_restantes == 0:
                 st.session_state.mensaje = f"Se te acabaron los intentos pibe, que fraca nisiquiera adivinar un numero podes. El numero era **{st.session_state.numero_secreto}**."
                 st.session_state.terminado = True
             elif intento < st.session_state.numero_secreto:
